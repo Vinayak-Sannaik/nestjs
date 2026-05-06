@@ -1,0 +1,132 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.3.3",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "projectFileMap": {},
+    "nonProjectFiles": [
+      {
+        "file": ".gitignore",
+        "hash": "12634402967133909834"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "1496440189091821171"
+      },
+      {
+        "file": "README.md",
+        "hash": "11100536971845484953"
+      },
+      {
+        "file": "config.ts",
+        "hash": "17259760901177490208"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "3543407816636579839"
+      },
+      {
+        "file": "nest-cli.json",
+        "hash": "789240945379598733"
+      },
+      {
+        "file": "package.json",
+        "hash": "12944168388183069477"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "3152996109209659421"
+      },
+      {
+        "file": "src/app/app.controller.ts",
+        "hash": "4552329938751326480"
+      },
+      {
+        "file": "src/app/app.module.ts",
+        "hash": "2638578949411416905"
+      },
+      {
+        "file": "src/app/app.service.ts",
+        "hash": "16892833931858030153"
+      },
+      {
+        "file": "src/app/auth/auth.module.ts",
+        "hash": "16399030945811117195"
+      },
+      {
+        "file": "src/app/auth/auth.resolver.ts",
+        "hash": "10413783196601568169"
+      },
+      {
+        "file": "src/app/auth/auth.service.ts",
+        "hash": "15217206147355230145"
+      },
+      {
+        "file": "src/app/auth/dto/create-auth.input.ts",
+        "hash": "17056547121157429340"
+      },
+      {
+        "file": "src/app/auth/dto/update-auth.input.ts",
+        "hash": "17184180321234946090"
+      },
+      {
+        "file": "src/app/auth/entities/auth.entity.ts",
+        "hash": "15424776837099087721"
+      },
+      {
+        "file": "src/app/user/dto/create-user.input.ts",
+        "hash": "17851887472900295588"
+      },
+      {
+        "file": "src/app/user/dto/update-user.input.ts",
+        "hash": "12354032929211432407"
+      },
+      {
+        "file": "src/app/user/entities/user.entity.ts",
+        "hash": "4594057886841323019"
+      },
+      {
+        "file": "src/app/user/user.controller.ts",
+        "hash": "11040470045774570933"
+      },
+      {
+        "file": "src/app/user/user.module.ts",
+        "hash": "8630665376020041342"
+      },
+      {
+        "file": "src/app/user/user.resolver.ts",
+        "hash": "1906390631279996419"
+      },
+      {
+        "file": "src/app/user/user.service.ts",
+        "hash": "4227322646613471229"
+      },
+      {
+        "file": "src/main.ts",
+        "hash": "7413835090676850158"
+      },
+      {
+        "file": "src/schema.gql",
+        "hash": "13171004965762478539"
+      },
+      {
+        "file": "test/app.e2e-spec.ts",
+        "hash": "9854962886418953540"
+      },
+      {
+        "file": "test/jest-e2e.json",
+        "hash": "7570273541430074424"
+      },
+      {
+        "file": "tsconfig.build.json",
+        "hash": "276845246908739715"
+      },
+      {
+        "file": "tsconfig.json",
+        "hash": "13757859475919901779"
+      }
+    ]
+  },
+  "externalNodesHash": "3289888528684007087"
+}
